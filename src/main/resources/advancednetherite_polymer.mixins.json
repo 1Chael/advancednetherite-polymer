@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.polymerpatch.an.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AdvancedNetheriteFabricMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

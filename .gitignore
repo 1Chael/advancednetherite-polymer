@@ -1,0 +1,10 @@
+.gradle/
+build/
+run/
+libs/*.jar
+*.log
+*.zip
+.DS_Store
+.idea/
+.vscode/
+.local/

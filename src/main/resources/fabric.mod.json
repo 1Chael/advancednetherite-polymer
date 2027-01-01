@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "advancednetherite_polymer",
+  "version": "${version}",
+  "name": "Advanced Netherite Polymer Patch",
+  "description": "Server-side Polymer patch that lets unmodded vanilla clients use Advanced Netherite content.",
+  "authors": [
+    "polymerpatch"
+  ],
+  "license": "GPL-3.0",
+  "environment": "server",
+  "mixins": [
+    "advancednetherite_polymer.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "dev.polymerpatch.an.AdvancedNetheritePolymer"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*",
+    "polymer-core": ">=0.17.5+26.2",
+    "polymer-blocks": ">=0.17.5+26.2",
+    "polymer-resource-pack": ">=0.17.5+26.2",
+    "advancednetherite": ">=2.4.2-26.2"
+  }
+}
